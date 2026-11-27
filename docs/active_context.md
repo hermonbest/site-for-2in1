@@ -178,9 +178,25 @@ The authentic studio video reel `assets/igexport-DbGQLUbOJmx.mp4` has been integ
 - [brand-graphics.css](file:///c:/docs/client/site%20for%202in1/brand-graphics.css): Updated section-title font-family to `var(--font-title)`.
 - [docs/active_context.md](file:///c:/docs/client/site%20for%202in1/docs/active_context.md): Ongoing architectural tracking and implementation records.
 
+## Gheralta Mountain Wedding Integration & Image Optimization
+1. **Camera Image Optimization Pipeline**:
+   - Processed 56 high-resolution camera originals (60-megapixel Sony Alpha camera RAW/JPEGs ranging from 25 MB to 59.5 MB each, totaling ~2.4 GB) located in `assets/portfolio/geralta/raw/`.
+   - Scaled each image with Lanczos resampling to 1920px longest edge (1280x1920 portrait / 1920x1280 landscape).
+   - Exported both ultra-efficient WebP (`photo-1.webp` through `photo-56.webp`, quality 84, ~105 KB to ~538 KB each) and standard JPEG (`photo-1.jpg` through `photo-56.jpg`, quality 84).
+   - Reduced total collection payload from ~2,400 MB down to ~15.5 MB (a 99.4% reduction in transfer weight) while maintaining crisp detail.
+   - Master files archived safely in `assets/portfolio/geralta/raw/`.
+   - Hero background cover optimized to `assets/portfolio/hero/gheralta-wedding-cover.webp` (156 KB).
+
+2. **Portfolio Gallery Commission Addition**:
+   - Added **Item 1: Gheralta Clifftop Ceremony & Majesty** (`data-category="wedding"`, `data-index="0"`) featuring all 56 photos with in-card carousel navigation, count badge (`56 Photos`), card dot indicators, and full integration into the fullscreen Lightbox modal and thumbnail strip.
+   - Re-indexed subsequent portfolio commissions (Equestrian Wedding to `data-index="1"`, Empress Habesha Kemis to `data-index="2"`, etc.).
+   - Enhanced `js/app.js` carousel dot updates so the active dot automatically scrolls into view (`scrollIntoView`) for sets with extensive photo counts.
+
 ## Status
-- Verified across mobile (iPhone Safari/Chrome 390x844) and desktop (1440x900) headless renders.
-- The Gheralta wedding cover image shows the groom, bride in white gown, veil, and mountain cliff with zero overlap behind action buttons and no clipping.
-- Zero broken images, zero em-dashes, and clean CSS cascading. Bumped stylesheet cache buster to `?v=7`.
+- Verified across mobile and desktop viewports.
+- All 87 images across all 7 portfolio commission cards verified to exist on disk (110 total HTML references, 0 missing assets).
+- Maintained zero em-dashes across all HTML, CSS, and JS files.
+- Scripts validated with `node -c js/app.js` (exit code 0).
+
 
 

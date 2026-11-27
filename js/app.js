@@ -375,7 +375,11 @@ function initCardCarousels() {
         });
       }
       dots.forEach((dot, dIdx) => {
-        dot.classList.toggle('active', dIdx === activeIndex);
+        const isActive = dIdx === activeIndex;
+        dot.classList.toggle('active', isActive);
+        if (isActive && dot.scrollIntoView) {
+          dot.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+        }
       });
       item.setAttribute('data-active-index', activeIndex);
     }
