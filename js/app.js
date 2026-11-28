@@ -1,6 +1,6 @@
 /**
  * 2 IN ONE PHOTOGRAPHY
- * Bole Medhanialem Milkomi City Complex Mall 2nd Floor, Addis Ababa, Ethiopia
+ * Awlo Business Center, 4th Floor, #418, Addis Ababa, Ethiopia
  * Direct: +251 939 194 666 / +251 905 894 444
  * Instagram: @2_in_one_photography (17.2K Followers, 1,401 Posts)
  * Tagline: "Being a photographer Book your events now,,,"
@@ -669,7 +669,7 @@ function initBookingForm() {
     const name = document.getElementById('bookingName')?.value.trim() || 'Client';
     const phone = document.getElementById('bookingPhone')?.value.trim() || 'Not specified';
     const date = document.getElementById('bookingDate')?.value || 'TBD';
-    const studio = document.getElementById('bookingStudio')?.value || 'Bole Medhanialem Studio';
+    const studio = document.getElementById('bookingStudio')?.value || 'Awlo Business Center, 4th Floor, #418';
     const service = document.getElementById('bookingService')?.value || 'Event Photography & Celebration';
     const notes = document.getElementById('bookingNotes')?.value.trim() || 'None';
 
